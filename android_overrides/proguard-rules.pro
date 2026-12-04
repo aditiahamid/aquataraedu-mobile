@@ -10,3 +10,7 @@
     @android.webkit.JavascriptInterface <methods>;
 }
 -dontwarn com.pichillilorenzo.flutter_inappwebview_android.**
+-dontwarn androidx.webkit.**
+-dontwarn org.chromium.**
+-dontwarn javax.annotation.**
+-dontwarn com.google.errorprone.annotations.**

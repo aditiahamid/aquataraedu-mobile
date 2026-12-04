@@ -71,6 +71,8 @@ jobs:
       - name: Install packages & generate AquataraEDU launcher icon
         run: |
           flutter pub get
+          # Patch AGP 9+ compatibility in third-party plugins still referencing proguard-android.txt
+          find "$HOME/.pub-cache/hosted" -name "build.gradle*" -exec sed -i "s/proguard-android\.txt/proguard-android-optimize.txt/g" {} +
           dart run flutter_launcher_icons
 
       - name: Build lean obfuscated split APKs
