@@ -14,3 +14,4 @@
 -dontwarn org.chromium.**
 -dontwarn javax.annotation.**
 -dontwarn com.google.errorprone.annotations.**
+-dontwarn com.google.android.play.core.**
