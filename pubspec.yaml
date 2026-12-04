@@ -1,0 +1,34 @@
+name: aquataraedu_mobile
+description: Aplikasi Mobile Resmi AquataraEDU — Platform Edukasi Modern (PoyyouTech)
+publish_to: 'none'
+version: 1.0.0+1
+
+environment:
+  sdk: '>=3.3.0 <4.0.0'
+
+dependencies:
+  flutter:
+    sdk: flutter
+  flutter_inappwebview: ^6.1.5
+  local_auth: ^2.3.0
+  connectivity_plus: ^6.1.0
+  permission_handler: ^11.3.1
+  url_launcher: ^6.3.1
+
+dev_dependencies:
+  flutter_test:
+    sdk: flutter
+  flutter_lints: ^4.0.0
+  flutter_launcher_icons: ^0.14.1
+
+flutter_launcher_icons:
+  android: true
+  ios: false
+  image_path: "assets/icon/aquatara_icon.png"
+  adaptive_icon_background: "#FFFFFF"
+  adaptive_icon_foreground: "assets/icon/aquatara_icon.png"
+
+flutter:
+  uses-material-design: true
+  assets:
+    - assets/icon/aquatara_icon.png
